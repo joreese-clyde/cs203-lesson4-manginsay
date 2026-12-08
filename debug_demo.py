@@ -4,5 +4,6 @@ def add_all(numbers):
         breakpoint()
         total += n
     return total
-    
+
+
 print(add_all([4, 8, 15]))
