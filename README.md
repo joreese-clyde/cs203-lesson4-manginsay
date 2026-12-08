@@ -1,1 +1,3 @@
-# cs203-lesson4-manginsay
+## How to Run
+Run the script using:
+`py hello.py`
